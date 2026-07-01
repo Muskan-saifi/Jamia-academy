@@ -1,0 +1,18 @@
+.co-founder-card {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xl);
+    padding: var(--space-2xl);
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: var(--radius-xl);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    margin-bottom: var(--space-3xl);
+
+}
+
+@media (min-width: 768px) {
+    .co-founder-card {
+        flex-direction: row-reverse;
+    }
+}
+/* Re-use founder-card classes for consistency */
